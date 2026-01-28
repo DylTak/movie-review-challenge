@@ -456,7 +456,7 @@ def get_movie_by_id(movie_id):
 
     session = get_session()
     try:
-    movie = session.query(Movie).filter(Movie.id == movie_id).first()
+        movie = session.query(Movie).filter(Movie.id == movie_id).first()
     
     
     # TODO: Write your code here!
